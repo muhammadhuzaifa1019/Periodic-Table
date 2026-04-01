@@ -1,0 +1,11 @@
+body { 
+    background-color: black;
+    color: wheat;
+    box-sizing: border-box;
+    height: 100vh;
+    margin-top: 8rem;
+}
+
+/* .table {
+    border: 1px solid white;
+} */
